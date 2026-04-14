@@ -1,0 +1,13 @@
+h1{
+    text-shadow: 2px -3px 2px rgb(223, 12, 12), -2px 3px 2px purple;
+    /* in 1st px(for x-axis) the positive number will show shadow in the right side of the words and for the negative it will go for left side */
+
+    /* in 2nd px(for y-axis) the positive for dowm and the negative for up  */
+
+    /* in 3rd px(for spread) higher the lower the density of shadow  */
+
+    /* you can add more shadow to the text by adding comma */
+}
+h1:hover{
+      box-shadow: 4px 4px 4px black;
+}

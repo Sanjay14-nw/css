@@ -1,0 +1,31 @@
+body{
+    background-color: grey;
+}
+
+h1{
+    background-color:rgb(196, 12, 12);
+    border-top-style: dotted;
+    /* it will append a line on the top of the <h1> */
+    border-left-style:groove;
+    /* same as the left side */
+    border-left-width:8px;
+    /* it will increase the width of border  */
+    border-bottom-style:dotted;
+    /* same as the bottom side */
+    padding: 5px;
+    
+}
+p{
+    border-style:solid;
+    /* it will append the solid line around the <p> */
+    border-width:10px;
+    /* it will increase the width of border */
+    background-color: blanchedalmond;
+    padding: 5px;
+    /* it will increse the space between letter and border */
+    border-radius: 20px;
+    /* higher the number higher the smother border  */
+    border-color:gold;
+    /* it will change the color of border  */
+
+}

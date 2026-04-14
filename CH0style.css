@@ -1,0 +1,16 @@
+ body{
+        background-color:grey }
+     h1{
+        color:purple;
+     }
+     p{background-color:aquamarine;color:white;}
+     #p1{
+      /* color:tomato; */
+     }
+     .even{
+      color:red;
+     }
+     .odd{
+      color:blue;
+     }
+     

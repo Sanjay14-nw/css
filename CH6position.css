@@ -1,0 +1,26 @@
+#box1{
+    border: 1px solid;
+    height: 300px;
+    width: 300px;
+    background-color: skyblue;
+    position: relative;
+    /* with relative we can change its direction */
+
+    top: 4px;
+    left: 50px;
+    position: sticky;
+    /* it stick the box in the position */
+}
+
+
+#box2{
+    border: 1px solid;
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+
+    position: absolute;
+    top: 0px;
+    position:fixed;
+    /* with this box can be fixed in the position in which we want */
+}

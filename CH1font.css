@@ -1,0 +1,26 @@
+ body{
+      background-color:grey 
+      /* this can change background color */
+   }
+     h1{
+      font-family:'courier New';
+      /* this is style of writing in the web */
+        color:purple;
+        /* it will select the color of letter */
+        font-size: 90px;
+        /* with this you will select the size of the letter */
+     }
+     p{
+      color: #53ee0c;
+      /* color change with hex color code */
+      background-color:rgb(82, 105, 105);
+      color:white;
+      font-family:'press start 2p', Courier,monospace;
+      font-style:italic;
+      font-weight:bold;
+      /* it will do bold the letter  */
+      text-decoration:dotted underline;
+      /* it will append underline under it */
+      font-size:38px;
+      }
+   

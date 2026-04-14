@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(154, 159, 159);
+}
+
+#box1{
+    width: 250px;
+    height: 250px;
+    background: red;
+    font-size: 150px;
+    text-align: center;
+
+    animation:mySide;
+    /* animation-duration: 5s; */
+    /* this will show the time duration of animation */
+    /* animation-iteration-count: infinite; */
+    /* this will do how many time you want to run the animation */
+    /* animation-play-state: running; */
+    /* if paused the animation will pause in that time  */
+    /* if running the animation will run continuesly */
+    /* animation-delay: 2s; */
+    /* how many secend to start the animation */
+    /* animation-timing-function: linear; */
+    /* with ease in and out it will stop when the animation get in the end of animation */
+    /* with linear its speed will be constant when the animation get in the end of animation */
+
+
+
+    animation: 5s linear 0s infinite running mycolorchange;
+    /* you can animated all this in a single line  */
+    /* 1.animation-duration 2.time-function 3.how many time 4.paused or running 5.keyframes name */
+}
+#box1:hover{
+    animation: 5s linear 0s infinite running mySide;
+    /* the you hover on the box1 the animation will start  */
+}
+#box1:active{
+    animation: 5s linear 0s infinite running mySide; 
+    /* when you click on the box the animation will start  */
+}
+
+@keyframes mySide{
+    from{margin-left: 0%;}
+    /* from where it start the animation  */
+    to{margin-left: 100%;}
+    /* where to end the animation */
+}
+
+@keyframes myrotate{
+    /* 100%{transform: rotateX(360deg);} */
+    /* this will animate the box as a rotating in a-axis*/
+    /* 100%{transform: rotateY(360deg);} */
+    /* this will animate the box as a rotatinh in y-axis */
+    /* 100%{transform: rotateZ(360deg);} */
+    /* this will animate the box as a rotating in z-axis */
+}
+
+@keyframes myopacity{
+    50%{transform: scale(0.5,0.5);}
+    /* this will increase and decrease the size of box in animation */
+}
+
+@keyframes mycolorchange{
+    20%{background-color: aqua;}
+    30%{background-color: rgb(197, 104, 17);}
+    40%{background-color: rgb(178, 204, 31);}
+    50%{background-color: rgb(57, 68, 223);}
+    60%{background-color: rgb(131, 59, 199);}
+    80%{background-color: rgb(105, 209, 114);}
+    100%{background-color: rgb(163, 31, 97);}
+
+}

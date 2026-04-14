@@ -1,0 +1,21 @@
+#box1{
+    border: solid;
+    width: 250px;
+    height: 250px;
+    font-size: 225px;
+    text-align: center;
+    background-color: tomato;
+
+    transform: translateX(50px);
+    /* it will push the box in x-axis */
+    transform: translateY(50px);
+    /* it will push the box in y-axis */
+    transform: translate(50px,50px);
+    /* (x-axis,y-axis)it can do both */
+    transform: rotate(123deg);
+    /* it rotate the box accoring to degree */
+    transform: scale();
+    /* it will increase there scale */
+    transform: skew(30deg,40deg) ;
+    /* it skew the box daigonalshape */
+}

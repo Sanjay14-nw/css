@@ -1,0 +1,21 @@
+body{
+    background-color:gray;
+}
+.box{
+    width: 100px;
+    height:100px;
+    border:1px solid;
+    font-size:40px;
+    background-image:url("https://tinyjpg.com/images/social/website.jpg") ;
+    /* with this you can add image in the web */
+    background-size: cover;
+    float:left;
+    /* it will keep the box in left */
+    /* float:right; */
+    /* it will keep the box in right */
+
+}
+p{
+    clear: both;
+    /* it will stop floating */
+}

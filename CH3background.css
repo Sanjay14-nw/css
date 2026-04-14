@@ -1,0 +1,20 @@
+body{
+    background-image:url("https://tinyjpg.com/images/social/website.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    /* to upper problem you have to use this but using this will leave a white spot in the bottom */
+    background-attachment: fixed; 
+    /* to solve the bottom problem you have to this fixed  */
+    background-position: center;
+    /* it will keep the background image in the center */
+}
+
+h1{
+    background:linear-gradient(to right,rgb(34, 140, 73),rgb(255, 255, 255));
+    color:rgb(235, 225, 225)
+}
+p{    background:linear-gradient(rgb(56, 167, 87),lightgreen);
+    /* it will change the color of background but the color is reapeating */
+   font-size: 30px;
+   color: aliceblue;
+}

@@ -1,0 +1,52 @@
+body{
+    background-color:grey;
+}
+button{
+    font-size: 50px;
+    border: color(srgb rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0));
+}
+
+button:hover{
+    /* this will help you to change the color when you hover in the button */
+    color: tomato;
+}
+button:visited{
+    /* this will change color when you visited the web */
+    color: chocolate;
+}
+button:active{
+color: firebrick;
+/* it change color when you click the button */
+}
+
+a:link{
+
+    font-size: 50px;
+    color: pink;
+}
+a:visited{
+    color:black;
+}
+a:hover{
+    color: aquamarine;
+}
+ul{
+    font-size: large;
+}
+
+li:nth-child(odd){
+    background-color: yellow;
+    /* it will change the odd no,s color */
+}
+li:nth-child(even){
+    background-color: tomato;
+    /* it will change the even no,s color */
+}
+li:nth-child(1){
+    /* it will change the color of 1st element */
+    background-color: green;
+}
+li:nth-child(10n){
+    /* it will change the color of 10th element */
+    background-color: rgb(184, 94, 248);
+}
